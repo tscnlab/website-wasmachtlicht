@@ -253,3 +253,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline-color:var(--c
 .press-item a{font-size:16px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .press-item a:hover{color:var(--coral-hover)}
 @media(max-width:600px){.press-item{grid-template-columns:1fr;gap:14px;padding:24px 0}.press-list{margin-top:30px}}
+
+.press-brand{height:64px;display:flex;align-items:center;margin-bottom:14px}
+.press-logo{display:block;width:56px;height:56px;object-fit:contain;object-position:left center}
+.press-logo--tagblatt{width:240px;max-width:100%;height:auto}
