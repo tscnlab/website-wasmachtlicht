@@ -257,3 +257,5 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline-color:var(--c
 .press-brand{height:64px;display:flex;align-items:center;margin-bottom:14px}
 .press-logo{display:block;width:56px;height:56px;object-fit:contain;object-position:left center}
 .press-logo--tagblatt{width:240px;max-width:100%;height:auto}
+
+.press-logo--br{width:80px;height:56px}
